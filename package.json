@@ -68,11 +68,11 @@
     "@types/dagre": "^0.7.54",
     "@types/react": "^19.0.8",
     "@types/react-dom": "^19.0.3",
-    "@vitest/coverage-v8": "^2.1.8",
+    "@vitest/coverage-v8": "^5.1.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "tsup": "^8.3.5",
     "typescript": "~5.7.2",
-    "vitest": "^2.1.8"
+    "vitest": "^5.1.2"
   }
 }
